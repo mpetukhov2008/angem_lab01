@@ -79,8 +79,8 @@ N=\max(|\Delta x|,|\Delta y|).
 $$
 
 $$
-x_i=\operatorname{lround}\!\left(x_0+\frac{i\Delta x}{N}\right),\qquad
-y_i=\operatorname{lround}\!\left(y_0+\frac{i\Delta y}{N}\right),
+x_i=\mathrm{lround}\!\left(x_0+\frac{i\Delta x}{N}\right),\qquad
+y_i=\mathrm{lround}\!\left(y_0+\frac{i\Delta y}{N}\right),
 \qquad i=1,\ldots,N.
 $$
 
